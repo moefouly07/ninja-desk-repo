@@ -1,0 +1,1021 @@
+{
+ "symbols": {
+  "AAPL": {
+   "pivot": 328.5,
+   "pivot_label": "328.5 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    328.5,
+    325.33,
+    323.2
+   ],
+   "resistance": [
+    329.9,
+    331.28,
+    334.3,
+    338.7,
+    340.56
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 328.73,
+   "day_change_pct": 0.66,
+   "prev_ohlc": {
+    "o": 326.05,
+    "h": 329.9,
+    "l": 324.96,
+    "c": 328.73,
+    "v": 62720836
+   },
+   "sma20": 345.47,
+   "sma50": 345.55,
+   "sma200": 310.26,
+   "ema20": 341.95,
+   "rsi14": 35.2,
+   "atr14": 7.05,
+   "rvol": 1.46,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 338.65 (-0.81%). 20-session range 338.15-360.83. Support: 336.22 (swing high 2026-09-11), 334.30 (swing low 2026-09-24). Resistance: 338.70 (swing low 2026-10-20), 340.56 (swing low 2026-11-20). SMA200 308.96 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close +9.61% vs SMA200). Chart-derived levels until a completed-bar break confirms. Dec 15 night (Clerk, aapl-309-dec15.md): Dec 14 close 332.67, grade-A swing PUT break below 334.30; downside stations added to support array: 331.28 (Dec 14 low), 325.33 (bottom of 325.33-325.81 Nov/Oct swing-low zone; daily close below it opens 320 air pocket, then 319.35, 315.34, 309.90 Sep low / 309.30 SMA200). 309.30 is a multi-session swing target, not a one-session target. Invalidation: daily close above 334.30, full story closed above 336.22. Chart-derived until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 332.67 (-1.77%), RSI14 36.27, ATR14 7.48, RVOL 1.11, SMA20 349.18, SMA50 345.95, SMA200 309.3 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 331.51 at 09:00 ET, IEX volume 1586 (-0.35% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 327.68 (-1.50%), RSI14 33.09, ATR14 7.36, RVOL 0.94, SMA20 347.92, SMA50 345.85, SMA200 309.62 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 327.11 at 09:05 ET, IEX volume 957 (-0.17% vs close). Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "AMD": {
+   "pivot": 512.12,
+   "pivot_label": "512.12 — Monday 2026-12-21 gate from Fri 2026-12-18 close (week-dec21-levels.md); half size week, approved plan",
+   "support": [
+    512.12,
+    509.38,
+    491.23,
+    460.44
+   ],
+   "resistance": [
+    515.64,
+    526.79
+   ],
+   "close_date": "2026-12-18",
+   "last_close": 512.84,
+   "day_change_pct": 1.12,
+   "prev_ohlc": {
+    "o": 473.09,
+    "h": 509.38,
+    "l": 471.92,
+    "c": 507.18,
+    "v": 31389552
+   },
+   "sma20": 440.04,
+   "sma50": 496.19,
+   "sma200": 450.78,
+   "ema20": 452.28,
+   "rsi14": 57.6,
+   "atr14": 36.65,
+   "rvol": 0.91,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 420.28 (+3.15%). 20-session range 370.40-571.14. Support: 402.10 (swing low 2026-11-05), 370.40 (swing low 2026-11-25). Resistance: 440.50 (swing low 2026-09-03), 451.00 (swing low 2026-08-24). SMA200 445.81 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -5.73% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 408.5 (-2.80%), RSI14 41.7, ATR14 36.62, RVOL 0.61, SMA20 448.06, SMA50 507.18, SMA200 446.85 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 412.62 at 08:55 ET, IEX volume 40 (+1.01% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 415.79 (+1.78%), RSI14 43.04, ATR14 35.61, RVOL 0.68, SMA20 443.64, SMA50 502.86, SMA200 447.94 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 443.87 at 08:35 ET, IEX volume 525 (+6.75% vs close). Gap flags: above 440.5. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Monday 2026-12-21 prep (2026-12-19): updated from Fri 2026-12-18 close per week-dec21-levels.md; next support/resistance set; chart-derived levels labeled there; half-size week per Bob approved plan; MU scalp banned until confirmed swing break."
+  },
+  "ANT": {
+   "pivot": 140.0,
+   "pivot_label": "140.0 — Monday 2026-12-21 gate from Fri 2026-12-18 close (week-dec21-levels.md); half size week, approved plan",
+   "support": [
+    140.0,
+    136.09,
+    134.57,
+    131.84
+   ],
+   "resistance": [
+    155.99,
+    167.77
+   ],
+   "close_date": "2026-12-18",
+   "last_close": 155.07,
+   "day_change_pct": 12.78,
+   "prev_ohlc": {
+    "o": 134.45,
+    "h": 139.89,
+    "l": 129.96,
+    "c": 137.5,
+    "v": 135451739
+   },
+   "sma20": 110.82,
+   "sma50": null,
+   "sma200": null,
+   "ema20": 110.82,
+   "rsi14": 78.4,
+   "atr14": 11.78,
+   "rvol": null,
+   "note": "Added 2026-12-15 night at Bob's order as a desk target. Only 17 completed SIP daily bars since listing 2026-11-19, so SMA20/50/200 and EMA20 are null — not fabricated. Last bar 2026-12-14 close 123.21 (+1.29% vs 121.64), high 131.18, low 117.25 (Alpaca SIP; bar complete flag read false after the close, treat close as provisional until next refresh). Support: 117.25 (Dec 14 low), 114.55 (Dec 11 low). Resistance: 128.27 (swing high 2026-12-04), 131.18 (Dec 14 high / all-time high). RSI14 66.20 and ATR14 12.23 Wilder from the 17 bars. RVOL 0.64 vs prior-16d SIP volume (IPO-week volume distorts the average). Catalysts: lockup unlock 303M shares 2026-12-15 (potential supply pressure); Nasdaq-100 entry before the 2026-12-21 open (index demand). External watch level 131.18 (Warren plan trigger, Dec 15) — reference only, not a desk level until a completed-bar break confirms. Chart-derived levels until a completed-bar break confirms (rule #36). Morning plan 2026-12-15 refresh: Dec 14 close 123.21 (+1.29%), RSI14 66.2, ATR14 11.63, RVOL 0.64, SMA20 None, SMA50 None, SMA200 None (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 124.71 at 08:55 ET, IEX volume 2633 (+1.22% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Dec 15 EOD (Clerk): close 129.22; station 128.27 added to support array (Dec 15 low / broken level) so sentinel never dead-ends (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 129.22 (+4.88%), RSI14 69.02, ATR14 11.41, RVOL 0.74, SMA20 None, SMA50 None, SMA200 None (18 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 133.59 at 08:50 ET, IEX volume 2550 (+3.38% vs close). Gap flags: above 131.18. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Resistance 131.84 added (Dec 15 high, chart-derived) above 131.18. | Monday 2026-12-21 prep (2026-12-19): updated from Fri 2026-12-18 close per week-dec21-levels.md; next support/resistance set; chart-derived levels labeled there; half-size week per Bob approved plan; MU scalp banned until confirmed swing break."
+  },
+  "AMZN": {
+   "pivot": 252.33,
+   "pivot_label": "254.00 — Dec 14 close 253.28 (-0.28% vs level); swing CALL above it FAILED on the daily leg by a hair (rule #20)",
+   "support": [
+    252.33,
+    249.58,
+    245.56
+   ],
+   "resistance": [
+    254,
+    255.02,
+    259.52
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 259.43,
+   "day_change_pct": 3.65,
+   "prev_ohlc": {
+    "o": 254.8,
+    "h": 260.3,
+    "l": 253.87,
+    "c": 259.43,
+    "v": 47607592
+   },
+   "sma20": 254.79,
+   "sma50": 256.39,
+   "sma200": 249.48,
+   "ema20": 255.41,
+   "rsi14": 53.32,
+   "atr14": 8.45,
+   "rvol": 1.1,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 252.39 (+1.00%). 20-session range 235.96-274.00. Support: 252.33 (swing low 2026-12-04), 249.58 (swing low 2026-09-10). Resistance: 254.00 (swing low 2026-11-17), 255.02 (swing low 2026-08-27). SMA200 248.63 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close +1.51% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 253.28 (+0.35%), RSI14 47.46, ATR14 8.48, RVOL 0.9, SMA20 255.93, SMA50 256.53, SMA200 248.85 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 257.45 at 09:00 ET, IEX volume 1500 (+1.65% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 250.87 (-0.95%), RSI14 45.53, ATR14 8.49, RVOL 0.87, SMA20 255.59, SMA50 256.52, SMA200 249.06 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 251.43 at 09:00 ET, IEX volume 280 (+0.22% vs close). Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "COIN": {
+   "pivot": 90.32,
+   "pivot_label": "90.32 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    90.32,
+    88.85,
+    84.7
+   ],
+   "resistance": [
+    93.18,
+    94.88,
+    101.71,
+    105.94
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 92.87,
+   "day_change_pct": 7.28,
+   "prev_ohlc": {
+    "o": 89.53,
+    "h": 93.18,
+    "l": 88.86,
+    "c": 92.87,
+    "v": 9303082
+   },
+   "sma20": 100.51,
+   "sma50": 132.1,
+   "sma200": 166.14,
+   "ema20": 103.28,
+   "rsi14": 37.61,
+   "atr14": 7.65,
+   "rvol": 0.87,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 97.53 (-3.04%). 20-session range 90.32-130.60. Support: 94.88 (swing low 2026-11-25), 90.32 (swing low 2026-12-07). Resistance: 101.71 (swing low 2026-11-20), 105.94 (SMA20). SMA200 168.08 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -41.97% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 94.69 (-2.91%), RSI14 35.48, ATR14 8.05, RVOL 0.65, SMA20 104.29, SMA50 137.76, SMA200 167.68 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Dec 15 EOD (Clerk): close 90.30; station 88.85 added to support array (Dec 15 low / broken level) so sentinel never dead-ends (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 90.3 (-4.64%), RSI14 33.26, ATR14 7.89, RVOL 0.96, SMA20 102.81, SMA50 135.8, SMA200 167.2 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "CRM": {
+   "pivot": 163.75,
+   "pivot_label": "20-session low 163.75 — close +0.49% vs it (chart-derived, Dec 14 refresh)",
+   "support": [
+    163.75,
+    161.47,
+    159.56,
+    153.53
+   ],
+   "resistance": [
+    167.88,
+    174.43,
+    179.91
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 159.24,
+   "day_change_pct": 1.58,
+   "prev_ohlc": {
+    "o": 157.16,
+    "h": 159.57,
+    "l": 155.825,
+    "c": 159.24,
+    "v": 10751866
+   },
+   "sma20": 179.78,
+   "sma50": 209.14,
+   "sma200": 196.85,
+   "ema20": 179.48,
+   "rsi14": 24.57,
+   "atr14": 7.92,
+   "rvol": 1.1,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 164.55 (-2.87%). 20-session range 163.75-220.00. Support: 163.75 (20-session low). Resistance: 167.88 (swing low 2026-12-03), 179.91 (swing low 2026-11-20). SMA200 197.53 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -16.70% vs SMA200). Chart-derived levels until a completed-bar break confirms. At/near 80-bar low — no second support inside the pull window; second support not recomputed in the Dec 14 SMA200 refresh — extend from the 260-bar history at the next morning plan. Morning plan 2026-12-15 refresh: Dec 14 close 164.5 (-0.03%), RSI14 24.24, ATR14 8.45, RVOL 0.81, SMA20 185.91, SMA50 213.19, SMA200 197.38 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull. Second support 161.47 added (swing low 2026-07-14, chart-derived) below the 163.75 20-session low. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Dec 15 EOD (Clerk): close 161.10; station 159.56 added to support array (Dec 15 low / broken level) so sentinel never dead-ends (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 161.1 (-2.07%), RSI14 22.8, ATR14 8.29, RVOL 1.06, SMA20 183.22, SMA50 211.81, SMA200 197.22 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "GLD": {
+   "pivot": 339.55,
+   "pivot_label": "339.55 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    330.94,
+    329.4
+   ],
+   "resistance": [
+    339.55,
+    340.54,
+    347.56,
+    352.91
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 339.19,
+   "day_change_pct": 1.22,
+   "prev_ohlc": {
+    "o": 335.74,
+    "h": 340.54,
+    "l": 335.225,
+    "c": 339.19,
+    "v": 7820927
+   },
+   "sma20": 336.88,
+   "sma50": 356.55,
+   "sma200": 394.12,
+   "ema20": 342.03,
+   "rsi14": 45.81,
+   "atr14": 7.51,
+   "rvol": 0.72,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 340.79 (+0.78%). 20-session range 313.96-357.32. Support: 339.55 (SMA20), 329.40 (swing low 2026-12-01). Resistance: 352.91 (swing high 2026-12-09), 354.67 (swing low 2026-10-30). SMA200 396.94 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -14.15% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 335.36 (-1.59%), RSI14 42.13, ATR14 7.75, RVOL 0.59, SMA20 338.54, SMA50 359.04, SMA200 396.2 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 337.61 at 08:45 ET, IEX volume 280 (+0.67% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 339.13 (+1.12%), RSI14 45.03, ATR14 7.63, RVOL 0.61, SMA20 337.85, SMA50 358.23, SMA200 395.45 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 333.63 at 08:45 ET, IEX volume 60 (-1.62% vs close). Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "GOOGL": {
+   "pivot": 264.22,
+   "pivot_label": "swing low 2026-11-20 264.22 — close +1.75% vs it (chart-derived, Dec 14 refresh)",
+   "support": [
+    264.22,
+    262.73,
+    262.23,
+    259.0
+   ],
+   "resistance": [
+    276.92,
+    282.44
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 279.92,
+   "day_change_pct": 5.23,
+   "prev_ohlc": {
+    "o": 271.09,
+    "h": 280.85,
+    "l": 270.91,
+    "c": 279.92,
+    "v": 36530581
+   },
+   "sma20": 279.09,
+   "sma50": 298.81,
+   "sma200": 334.28,
+   "ema20": 279.71,
+   "rsi14": 47.72,
+   "atr14": 10.26,
+   "rvol": 0.97,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 268.85 (-1.15%). 20-session range 262.07-304.97. Support: 264.22 (swing low 2026-11-20), 262.73 (swing low 2026-11-25). Resistance: 276.92 (swing low 2026-10-30), 282.44 (SMA20). SMA200 335.03 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -19.75% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 266.59 (-0.84%), RSI14 35.98, ATR14 10.23, RVOL 0.89, SMA20 280.98, SMA50 303.53, SMA200 334.8 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 268.77 at 08:45 ET, IEX volume 1211 (+0.82% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Dec 15 EOD (Clerk): close 262.57; station 262.23 added to support array (Dec 15 low / broken level) so sentinel never dead-ends (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 262.57 (-1.51%), RSI14 34.08, ATR14 10.07, RVOL 0.8, SMA20 279.92, SMA50 301.85, SMA200 334.59 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 263.85 at 09:00 ET, IEX volume 404 (+0.49% vs close). Gap flags: above 262.73. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "IBM": {
+   "pivot": 290.34,
+   "pivot_label": "swing high 2026-12-09 290.34 — close -5.18% vs it (chart-derived, Dec 14 refresh)",
+   "support": [
+    262.29,
+    259.87,
+    256.3
+   ],
+   "resistance": [
+    277.6,
+    290.34
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 270.82,
+   "day_change_pct": 1.14,
+   "prev_ohlc": {
+    "o": 269.6575,
+    "h": 272.77,
+    "l": 264.3,
+    "c": 270.82,
+    "v": 5901439
+   },
+   "sma20": 258.24,
+   "sma50": 249.21,
+   "sma200": 245.45,
+   "ema20": 262.71,
+   "rsi14": 58.85,
+   "atr14": 9.46,
+   "rvol": 0.9,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 275.30 (-1.11%). 20-session range 222.74-290.34. Support: 259.87 (swing high 2026-11-02), 256.30 (swing high 2026-10-22). Resistance: 290.34 (swing high 2026-12-09). SMA200 244.95 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close +12.39% vs SMA200). Chart-derived levels until a completed-bar break confirms. Extra resistance 277.60 = prior daily high (thin swing map). Morning plan 2026-12-15 refresh: Dec 14 close 270.75 (-1.65%), RSI14 59.71, ATR14 9.83, RVOL 0.81, SMA20 253.13, SMA50 246.4, SMA200 245.1 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 265.64 (-1.89%), RSI14 55.68, ATR14 9.76, RVOL 1.02, SMA20 254.29, SMA50 247.28, SMA200 245.23 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "META": {
+   "pivot": 688,
+   "pivot_label": "660.80 lost on Dec 14 close 659.14 without a Tier-A fire; next support 655.75; resistance 688.00",
+   "support": [
+    661.55,
+    660.8,
+    655.75,
+    642.8
+   ],
+   "resistance": [
+    688,
+    692.65,
+    711.68
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 703.8,
+   "day_change_pct": 3.82,
+   "prev_ohlc": {
+    "o": 692.03,
+    "h": 712.45,
+    "l": 687.5,
+    "c": 703.8,
+    "v": 17041832
+   },
+   "sma20": 638.1,
+   "sma50": 649.87,
+   "sma200": 627.8,
+   "ema20": 652.04,
+   "rsi14": 63.36,
+   "atr14": 26.59,
+   "rvol": 1.11,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 687.34 (+5.85%). 20-session range 558.68-688.00. Support: 660.80 (swing low 2026-09-18), 655.75 (swing high 2026-12-02). Resistance: 688.00 (20-session high), 711.68 (swing low 2026-10-08). SMA200 627.43 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close +9.55% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 659.14 (-4.10%), RSI14 54.47, ATR14 26.58, RVOL 1.07, SMA20 629.21, SMA50 653.12, SMA200 627.49 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 674.97 at 08:40 ET, IEX volume 160 (+2.40% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 657.72 (-0.22%), RSI14 54.09, ATR14 26.16, RVOL 0.78, SMA20 630.77, SMA50 651.44, SMA200 627.51 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 668.5 at 09:00 ET, IEX volume 221 (+1.64% vs close). Gap flags: above 660.8. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "MRNA": {
+   "pivot": 252.3,
+   "pivot_label": "252.3 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    234.78,
+    230.0,
+    208.51
+   ],
+   "resistance": [
+    242.29,
+    252.3,
+    254.48,
+    280.8,
+    282.5
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 242.05,
+   "day_change_pct": 9.61,
+   "prev_ohlc": {
+    "o": 262.2,
+    "h": 282.5,
+    "l": 239.25,
+    "c": 242.05,
+    "v": 37962256
+   },
+   "sma20": 233.27,
+   "sma50": 228.53,
+   "sma200": 117.49,
+   "ema20": 234.06,
+   "rsi14": 54.26,
+   "atr14": 19.86,
+   "rvol": 4.38,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 235.11 (-1.50%). 20-session range 189.98-271.39. Support: 234.78 (swing low 2026-12-03), 230.00 (swing high 2026-11-24). Resistance: 242.29 (swing high 2026-10-15), 254.48 (swing high 2026-10-21). SMA200 114.02 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close +106.20% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 227.175 (-3.38%), RSI14 47.37, ATR14 17.04, RVOL 0.63, SMA20 230.14, SMA50 226.65, SMA200 114.89 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 218.63 (-3.76%), RSI14 44.0, ATR14 16.92, RVOL 0.64, SMA20 230.31, SMA50 226.95, SMA200 115.72 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "MSFT": {
+   "pivot": 446.13,
+   "pivot_label": "446.13 — Monday 2026-12-21 gate from Fri 2026-12-18 close (week-dec21-levels.md); half size week, approved plan",
+   "support": [
+    446.13,
+    441.96,
+    435.7,
+    426.3
+   ],
+   "resistance": [
+    453.76,
+    463.36,
+    477.39
+   ],
+   "close_date": "2026-12-18",
+   "last_close": 452.15,
+   "day_change_pct": 2.95,
+   "prev_ohlc": {
+    "o": 431.29,
+    "h": 441.9599,
+    "l": 430.91,
+    "c": 439.2,
+    "v": 35669086
+   },
+   "sma20": 464.87,
+   "sma50": 503.24,
+   "sma200": 449.19,
+   "ema20": 461.6,
+   "rsi14": 43.2,
+   "atr14": 15.47,
+   "rvol": 1.28,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 439.91 (-0.38%). 20-session range 435.70-527.95. Support: 435.70 (20-session low). Resistance: 446.13 (swing low 2026-12-04), 477.39 (swing low 2026-11-25). SMA200 448.63 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -1.94% vs SMA200). Chart-derived levels until a completed-bar break confirms. At/near 80-bar low — no second support inside the pull window. Dec 15 night (msft-gex-dec15.md + 260-bar SIP history): Dec 14 close 428.19, swing PUT break below 435.70 (grade C); downside stations added to support array: 420.00 (GEX put wall from Bob's screenshot — acceleration/magnet zone, NOT a safe support; corroborated by heavy Apr-May 2026 congestion around 420 in completed SIP daily bars), then 411.30 (swing low 2026-05-20; 411.41 swing low 2026-04-23). Invalidation: daily close back above 435.70. Morning-plan refresh must carry these stations, not drop them. Morning plan 2026-12-15 refresh: Dec 14 close 428.19 (-2.66%), RSI14 29.07, ATR14 15.87, RVOL 0.98, SMA20 477.31, SMA50 509.25, SMA200 448.81 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 434.88 at 09:00 ET, IEX volume 2360 (+1.56% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 422.28 (-1.38%), RSI14 27.77, ATR14 15.8, RVOL 1.13, SMA20 472.52, SMA50 507.19, SMA200 448.92 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 425.28 at 09:00 ET, IEX volume 334 (+0.71% vs close). Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Monday 2026-12-21 prep (2026-12-19): updated from Fri 2026-12-18 close per week-dec21-levels.md; next support/resistance set; chart-derived levels labeled there; half-size week per Bob approved plan; MU scalp banned until confirmed swing break."
+  },
+  "MSTR": {
+   "pivot": 56.59,
+   "pivot_label": "56.59 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    56.59,
+    51.65
+   ],
+   "resistance": [
+    59.0,
+    59.42,
+    60.13,
+    60.95,
+    69.13
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 58.8,
+   "day_change_pct": 9.64,
+   "prev_ohlc": {
+    "o": 56.655,
+    "h": 59.4238,
+    "l": 56.42,
+    "c": 58.8,
+    "v": 38760132
+   },
+   "sma20": 71.2,
+   "sma50": 108.81,
+   "sma200": 126.22,
+   "ema20": 73.54,
+   "rsi14": 30.83,
+   "atr14": 6.7,
+   "rvol": 1.07,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 60.16 (-6.48%). 20-session range 60.13-113.08. Support: 60.13 (20-session low). Resistance: 60.95 (swing low 2026-12-08), 70.37 (swing low 2026-11-25). SMA200 127.81 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -52.93% vs SMA200). Chart-derived levels until a completed-bar break confirms. At/near 80-bar low — no second support inside the pull window; second support not recomputed in the Dec 14 SMA200 refresh — extend from the 260-bar history at the next morning plan. Morning plan 2026-12-15 refresh: Dec 14 close 59.05 (-1.85%), RSI14 26.8, ATR14 7.24, RVOL 0.67, SMA20 77.23, SMA50 115.08, SMA200 127.46 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull. Support 59.00 added (Dec 14 / week low, chart-derived); no swing low below it inside the 160-bar window — at the lows, no second chart support fabricated. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Dec 15 EOD (Clerk): close 56.76; station 56.59 added to support array (Dec 15 low / broken level) so sentinel never dead-ends (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 56.76 (-3.88%), RSI14 25.81, ATR14 6.9, RVOL 0.85, SMA20 74.92, SMA50 112.92, SMA200 127.06 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "MU": {
+   "pivot": 806.34,
+   "pivot_label": "806.34 — Monday 2026-12-21 gate from Fri 2026-12-18 close (week-dec21-levels.md); half size week, approved plan",
+   "support": [
+    806.34,
+    774.8,
+    698.21
+   ],
+   "resistance": [
+    811.11,
+    812.74,
+    818.67,
+    877.0
+   ],
+   "close_date": "2026-12-18",
+   "last_close": 806.37,
+   "day_change_pct": -6.22,
+   "prev_ohlc": {
+    "o": 816.645,
+    "h": 877,
+    "l": 811.67,
+    "c": 859.81,
+    "v": 52794549
+   },
+   "sma20": 709.69,
+   "sma50": 796.43,
+   "sma200": 800.37,
+   "ema20": 745.45,
+   "rsi14": 54.7,
+   "atr14": 64.9,
+   "rvol": 1.32,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 756.75 (+6.62%). 20-session range 548.13-796.18. Support: 698.21 (SMA20), 666.88 (swing low 2026-11-17). Resistance: 760.01 (swing high 2026-11-19), 774.80 (swing high 2026-12-03). SMA200 792.68 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -4.53% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 739.65 (-2.26%), RSI14 50.08, ATR14 62.96, RVOL 1.1, SMA20 696.28, SMA50 812.29, SMA200 794.31 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 755.58 at 08:50 ET, IEX volume 315 (+2.15% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 743.26 (+0.49%), RSI14 50.42, ATR14 61.1, RVOL 1.1, SMA20 697.49, SMA50 805.87, SMA200 795.97 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 782.1 at 09:00 ET, IEX volume 179 (+5.23% vs close). Gap flags: above 760.01, above 774.8. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Resistance 806.34 added (Dec 14 high, chart-derived) above 774.80 so a premarket gap above both never dead-ends. | Monday 2026-12-21 prep (2026-12-19): updated from Fri 2026-12-18 close per week-dec21-levels.md; next support/resistance set; chart-derived levels labeled there; half-size week per Bob approved plan; MU scalp banned until confirmed swing break."
+  },
+  "NOW": {
+   "pivot": 75.47,
+   "pivot_label": "75.47 20-session low — Dec 14 close 77.99 (+3.35% vs pivot); watch-only, 172 watch disabled, keep/re-aim/kill pending Bob",
+   "support": [
+    75.47,
+    74.24
+   ],
+   "resistance": [
+    84.52,
+    86.85,
+    87.33
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 79.14,
+   "day_change_pct": 4.26,
+   "prev_ohlc": {
+    "o": 77,
+    "h": 79.2,
+    "l": 76.61,
+    "c": 79.14,
+    "v": 18509433
+   },
+   "sma20": 85.39,
+   "sma50": 109.18,
+   "sma200": 111.36,
+   "ema20": 86.3,
+   "rsi14": 32.63,
+   "atr14": 4.3,
+   "rvol": 0.97,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 75.55 (-5.50%). 20-session range 75.47-102.86. Support: 75.47 (20-session low). Resistance: 86.85 (swing low 2026-11-25), 87.33 (swing low 2026-11-20). SMA200 112.03 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -32.56% vs SMA200). Chart-derived levels until a completed-bar break confirms. At/near 80-bar low — no second support inside the pull window; second support not recomputed in the Dec 14 SMA200 refresh — extend from the 260-bar history at the next morning plan. Morning plan 2026-12-15 refresh: Dec 14 close 77.99 (+3.23%), RSI14 27.43, ATR14 4.63, RVOL 1.25, SMA20 87.92, SMA50 112.77, SMA200 111.88 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 77.27 (-0.92%), RSI14 26.88, ATR14 4.48, RVOL 0.83, SMA20 86.81, SMA50 111.6, SMA200 111.72 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "NVDA": {
+   "pivot": 138.46,
+   "pivot_label": "138.46 — Monday 2026-12-21 gate from Fri 2026-12-18 close (week-dec21-levels.md); half size week, approved plan",
+   "support": [
+    138.46,
+    134.39,
+    132.89
+   ],
+   "resistance": [
+    141.72,
+    159.98
+   ],
+   "close_date": "2026-12-18",
+   "last_close": 141.22,
+   "day_change_pct": 2.5,
+   "prev_ohlc": {
+    "o": 130.405,
+    "h": 138.46,
+    "l": 130.35,
+    "c": 137.77,
+    "v": 391275489
+   },
+   "sma20": 139.63,
+   "sma50": 175.92,
+   "sma200": 199.14,
+   "ema20": 141.05,
+   "rsi14": 46.1,
+   "atr14": 9.45,
+   "rvol": 1.19,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 127.53 (+1.56%). 20-session range 123.88-171.50. Support: 126.54 (swing low 2026-12-07), 124.50 (swing low 2026-11-20). Resistance: 134.39 (swing high 2026-12-09), 141.17 (swing low 2026-11-25). SMA200 200.23 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -36.31% vs SMA200). Chart-derived levels until a completed-bar break confirms. Dec 15 night (nvda-gex-dec15.md + audit): Dec 14 close 123.62, swing PUT break below 126.54; 120.00 added to support array as next downside station from Bob's GEX screenshot put wall — acceleration/magnet zone, NOT a safe support; a volume break through it can speed the drop. Call wall 130.00 caps a bounce, needs reclaim of 126.54 first. Gamma flip 144.92 is environment context only, not a trading level. Invalidation: daily close above 126.54. Morning plan 2026-12-15 refresh: Dec 14 close 123.62 (-3.07%), RSI14 31.08, ATR14 9.81, RVOL 0.62, SMA20 143.74, SMA50 182.63, SMA200 199.97 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Dec 15 EOD (Clerk): close 119.22; station 119.11 added to support array (Dec 15 low / broken level) so sentinel never dead-ends (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 119.22 (-3.56%), RSI14 29.42, ATR14 9.43, RVOL 0.92, SMA20 141.9, SMA50 180.24, SMA200 199.65 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 121.5 at 09:05 ET, IEX volume 1341 (+1.91% vs close). Gap flags: above 120.0. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Monday 2026-12-21 prep (2026-12-19): updated from Fri 2026-12-18 close per week-dec21-levels.md; next support/resistance set; chart-derived levels labeled there; half-size week per Bob approved plan; MU scalp banned until confirmed swing break."
+  },
+  "PLTR": {
+   "pivot": 192.22,
+   "pivot_label": "192.22 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    192.22,
+    184.45,
+    184.04,
+    181.1
+   ],
+   "resistance": [
+    195.95,
+    196.11
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 194.8,
+   "day_change_pct": 6.47,
+   "prev_ohlc": {
+    "o": 186.74,
+    "h": 195.95,
+    "l": 186.74,
+    "c": 194.8,
+    "v": 20347036
+   },
+   "sma20": 174.43,
+   "sma50": 180.45,
+   "sma200": 157.6,
+   "ema20": 178.46,
+   "rsi14": 62.96,
+   "atr14": 8.79,
+   "rvol": 1.02,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 179.83 (-0.57%). 20-session range 142.28-192.22. Support: 175.41 (swing high 2026-11-11), 174.28 (swing low 2026-12-07). Resistance: 181.10 (SMA50), 184.45 (swing low 2026-10-16). SMA200 156.85 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close +14.65% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 175.89 (-2.19%), RSI14 50.15, ATR14 8.72, RVOL 0.84, SMA20 170.33, SMA50 180.84, SMA200 157.05 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 177.96 (+1.18%), RSI14 51.78, ATR14 8.59, RVOL 0.63, SMA20 171.21, SMA50 180.62, SMA200 157.21 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 178.86 at 08:30 ET, IEX volume 100 (+0.51% vs close). Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "QQQ": {
+   "pivot": 676.49,
+   "pivot_label": "676.49 — Monday 2026-12-21 gate from Fri 2026-12-18 close (week-dec21-levels.md); half size week, approved plan",
+   "support": [
+    676.49,
+    671.01,
+    667.68,
+    657.43
+   ],
+   "resistance": [
+    678.0,
+    687.14,
+    695.57
+   ],
+   "close_date": "2026-12-18",
+   "last_close": 677.9,
+   "day_change_pct": 1.57,
+   "prev_ohlc": {
+    "o": 650.66,
+    "h": 667.68,
+    "l": 650.19,
+    "c": 667.39,
+    "v": 60223739
+   },
+   "sma20": 646.7,
+   "sma50": 679.53,
+   "sma200": 686.8,
+   "ema20": 651.63,
+   "rsi14": 56.2,
+   "atr14": 17.78,
+   "rvol": 1.09,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 640.57 (+1.26%). 20-session range 606.23-688.75. Support: 607.74 (swing low 2026-11-25). Resistance: 641.28 (swing low 2026-12-07), 647.05 (swing low 2026-11-05). SMA200 686.11 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -6.64% vs SMA200). Chart-derived levels until a completed-bar break confirms. Extra support 636.72 = prior daily low (thin swing map). Morning plan 2026-12-15 refresh: Dec 14 close 631.8 (-1.37%), RSI14 40.66, ATR14 17.68, RVOL 0.7, SMA20 648.96, SMA50 686.34, SMA200 686.23 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 636.95 at 08:35 ET, IEX volume 296 (+0.82% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Dec 15 EOD (Clerk): close 626.53; station 626.34 added to support array (Dec 15 low / broken level) so sentinel never dead-ends (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 626.53 (-0.83%), RSI14 39.28, ATR14 17.34, RVOL 0.78, SMA20 647.2, SMA50 683.75, SMA200 686.33 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Monday 2026-12-21 prep (2026-12-19): updated from Fri 2026-12-18 close per week-dec21-levels.md; next support/resistance set; chart-derived levels labeled there; half-size week per Bob approved plan; MU scalp banned until confirmed swing break."
+  },
+  "SLV": {
+   "pivot": 39.25,
+   "pivot_label": "39.25 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    39.25,
+    37.31,
+    34.48
+   ],
+   "resistance": [
+    39.49,
+    39.66,
+    40.14,
+    41.14
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 39.29,
+   "day_change_pct": 2.72,
+   "prev_ohlc": {
+    "o": 38.96,
+    "h": 39.49,
+    "l": 38.76,
+    "c": 39.29,
+    "v": 16836580
+   },
+   "sma20": 39.34,
+   "sma50": 44.74,
+   "sma200": 57.85,
+   "ema20": 40.34,
+   "rsi14": 43.15,
+   "atr14": 1.64,
+   "rvol": 0.64,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 39.32 (+0.13%). 20-session range 34.48-45.17. Support: 34.48 (swing low 2026-11-25). Resistance: 39.66 (swing high 2026-11-27), 40.14 (SMA20). SMA200 58.67 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -32.98% vs SMA200). Chart-derived levels until a completed-bar break confirms. Extra support 39.25 = prior daily low (thin swing map). Morning plan 2026-12-15 refresh: Dec 14 close 37.75 (-3.99%), RSI14 36.65, ATR14 1.73, RVOL 0.76, SMA20 39.82, SMA50 45.7, SMA200 58.43 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 38.58 (+2.20%), RSI14 39.88, ATR14 1.71, RVOL 0.65, SMA20 39.63, SMA50 45.37, SMA200 58.22 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 37.84 at 08:40 ET, IEX volume 300 (-1.92% vs close). Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "SMH": {
+   "pivot": 445.32,
+   "pivot_label": "445.32 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    445.32,
+    443.48,
+    439.19,
+    436.1,
+    419.04,
+    415.88
+   ],
+   "resistance": [
+    468.88,
+    469.5,
+    473.33,
+    479.96
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 468.28,
+   "day_change_pct": 8.33,
+   "prev_ohlc": {
+    "o": 447.928,
+    "h": 468.88,
+    "l": 447.864,
+    "c": 468.28,
+    "v": 14601924
+   },
+   "sma20": 436.31,
+   "sma50": 490.47,
+   "sma200": 527.76,
+   "ema20": 443.91,
+   "rsi14": 53.36,
+   "atr14": 24.65,
+   "rvol": 1.32,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 427.03 (+3.27%). 20-session range 393.88-500.27. Support: 415.88 (swing low 2026-12-07), 396.85 (swing low 2026-11-20). Resistance: 443.48 (SMA20), 445.32 (swing low 2026-11-17). SMA200 527.15 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -18.99% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 414.88 (-2.85%), RSI14 40.3, ATR14 24.31, RVOL 1.03, SMA20 439.88, SMA50 502.1, SMA200 527.2 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 409.58 (-1.28%), RSI14 39.33, ATR14 23.51, RVOL 0.68, SMA20 437.27, SMA50 497.61, SMA200 527.21 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "SOXX": {
+   "pivot": 144.8,
+   "pivot_label": "144.8 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    144.8,
+    140.8,
+    138.25,
+    136.16,
+    130.75,
+    122.2
+   ],
+   "resistance": [
+    149.05,
+    149.74,
+    154.37
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 148.78,
+   "day_change_pct": 8.73,
+   "prev_ohlc": {
+    "o": 141.765,
+    "h": 149.05,
+    "l": 141.65,
+    "c": 148.78,
+    "v": 41475037
+   },
+   "sma20": 135.27,
+   "sma50": 150.26,
+   "sma200": 162.58,
+   "ema20": 137.98,
+   "rsi14": 55.46,
+   "atr14": 8.39,
+   "rvol": 0.94,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 133.75 (+3.89%). 20-session range 118.18-154.37. Support: 130.75 (swing low 2026-11-05), 122.20 (swing low 2026-11-20). Resistance: 136.16 (swing low 2026-11-17), 136.79 (SMA20). SMA200 162.16 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -17.52% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 129.36 (-3.28%), RSI14 42.24, ATR14 8.25, RVOL 0.85, SMA20 135.79, SMA50 153.72, SMA200 162.22 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 130.4 at 08:50 ET, IEX volume 9427 (+0.80% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 128.4 (-0.74%), RSI14 41.69, ATR14 7.96, RVOL 0.67, SMA20 135.15, SMA50 152.36, SMA200 162.27 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 134.61 at 09:00 ET, IEX volume 2569 (+4.84% vs close). Gap flags: above 130.75. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "SPCX": {
+   "pivot": 144.89,
+   "pivot_label": "swing low 2026-09-10 144.89 — close -0.09% vs it (chart-derived, Dec 14 refresh)",
+   "support": [
+    143.64,
+    142.87,
+    136.6
+   ],
+   "resistance": [
+    144.89,
+    145.36,
+    148.81,
+    151.0
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 152.41,
+   "day_change_pct": 3.53,
+   "prev_ohlc": {
+    "o": 148.555,
+    "h": 152.71,
+    "l": 145.71,
+    "c": 152.41,
+    "v": 113880894
+   },
+   "sma20": 137.68,
+   "sma50": 142.16,
+   "sma200": null,
+   "ema20": 141.17,
+   "rsi14": 61.51,
+   "atr14": 7.35,
+   "rvol": 1.11,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 144.76 (+3.98%). 20-session range 112.93-147.29. Support: 143.64 (SMA50), 142.87 (swing low 2026-09-15). Resistance: 144.89 (swing low 2026-09-10), 145.36 (swing low 2026-09-28). SMA200 null — only 127 completed SIP daily bars since 2026-06-12 (recent listing, <200 sessions); not fabricated. Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 146.95 (+1.51%), RSI14 57.97, ATR14 7.65, RVOL 1.1, SMA20 136.36, SMA50 143.4, SMA200 None (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull. Resistance 148.81 added (chart-derived, Dec 14 journal) above the close; swing CALL above 145.36 held Dec 14. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 149.25 (+1.57%), RSI14 59.74, ATR14 7.43, RVOL 1.06, SMA20 136.96, SMA50 142.96, SMA200 None (129 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "SPY": {
+   "pivot": 725.29,
+   "pivot_label": "725.29 — Monday 2026-12-21 gate from Fri 2026-12-18 close (week-dec21-levels.md); half size week, approved plan",
+   "support": [
+    725.29,
+    719.24,
+    711.43,
+    706.79
+   ],
+   "resistance": [
+    727.64,
+    735.88,
+    741.32
+   ],
+   "close_date": "2026-12-18",
+   "last_close": 727.39,
+   "day_change_pct": 1.15,
+   "prev_ohlc": {
+    "o": 704.91,
+    "h": 719.24,
+    "l": 704.86,
+    "c": 719.14,
+    "v": 76415864
+   },
+   "sma20": 717.51,
+   "sma50": 742.93,
+   "sma200": 735.65,
+   "ema20": 718.77,
+   "rsi14": 51.5,
+   "atr14": 13.66,
+   "rvol": 1.25,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 705.29 (+0.25%). 20-session range 686.75-760.12. Support: 695.45 (swing low 2026-11-25), 686.75 (swing low 2026-11-20). Resistance: 725.29 (SMA20), 727.64 (swing high 2026-12-09). Dec 15 night (scalp-plan-dec15.md, spy-floor-dec15.md, spy-rally3-dec15.md): Dec 14 close 697.43; near reclaim resistances added to resistance array: 702.75 (Dec 11 low zone top; scalp trigger on completed 15m close above), 706.79 (Dec 14 low; daily close above = first lean-flip leg, with QQQ above 641.28 and VIX below 20), 711.43 (Dec 11 high; rally target / stronger reclaim). Support 695.45 floor test, then 686.75. Morning-plan refresh must carry these reclaim levels, not drop them. SMA200 735.34 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -4.09% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 697.43 (-1.11%), RSI14 34.1, ATR14 13.06, RVOL 0.86, SMA20 722.45, SMA50 747.47, SMA200 735.39 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Dec 16 pre-open (spy-weekly-630-580-dec16.md): next station below 686.75 added to support array: 673.61 (provisional weekly SMA100, zone 671-676; weekly SMA100 at last completed week 672.71) so a break below 686.75 never dead-ends (rules #9/#36); morning-plan refresh must carry it, not drop it. 630/580 are multi-week tail stations only, not next levels. Morning plan 2026-12-16 refresh: Dec 15 close 688.57 (-1.27%), RSI14 31.32, ATR14 13.08, RVOL 1.25, SMA20 719.88, SMA50 745.75, SMA200 735.4 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). | Monday 2026-12-21 prep (2026-12-19): updated from Fri 2026-12-18 close per week-dec21-levels.md; next support/resistance set; chart-derived levels labeled there; half-size week per Bob approved plan; MU scalp banned until confirmed swing break."
+  },
+  "STX": {
+   "pivot": 522.27,
+   "pivot_label": "SMA20 522.27 — close -2.44% vs it (chart-derived, Dec 14 refresh)",
+   "support": [
+    495.33,
+    483.1
+   ],
+   "resistance": [
+    522.27,
+    568.31
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 630.78,
+   "day_change_pct": 11.14,
+   "prev_ohlc": {
+    "o": 605.5,
+    "h": 634.8179,
+    "l": 604.37,
+    "c": 630.78,
+    "v": 5573582
+   },
+   "sma20": 531.63,
+   "sma50": 584.63,
+   "sma200": 714.6,
+   "ema20": 545.32,
+   "rsi14": 60.06,
+   "atr14": 45.63,
+   "rvol": 1.39,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 509.54 (+0.98%). 20-session range 432.04-614.00. Support: 495.33 (swing low 2026-12-07), 483.10 (swing low 2026-11-17). Resistance: 522.27 (SMA20), 568.31 (swing high 2026-11-19). SMA200 711.03 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -28.34% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 525.71 (+3.17%), RSI14 46.59, ATR14 43.92, RVOL 0.96, SMA20 522.14, SMA50 600.46, SMA200 711.62 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 510.69 (-2.86%), RSI14 44.57, ATR14 42.8, RVOL 1.0, SMA20 522.73, SMA50 592.93, SMA200 712.27 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "TSLA": {
+   "pivot": 370.36,
+   "pivot_label": "370.36 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    370.36,
+    354.05,
+    345.88,
+    344.33
+   ],
+   "resistance": [
+    379.02,
+    381.13
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 376.03,
+   "day_change_pct": 3.43,
+   "prev_ohlc": {
+    "o": 373.045,
+    "h": 381.13,
+    "l": 371.08,
+    "c": 376.03,
+    "v": 26776047
+   },
+   "sma20": 380.8,
+   "sma50": 381.24,
+   "sma200": 379.13,
+   "ema20": 375.93,
+   "rsi14": 49.41,
+   "atr14": 18.42,
+   "rvol": 0.74,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 349.17 (+0.37%). 20-session range 343.60-430.50. Support: 345.88 (swing low 2026-09-30), 344.33 (swing low 2026-11-20). Resistance: 349.33 (swing low 2026-10-16), 354.05 (swing low 2026-09-15). SMA200 379.81 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -8.07% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 362.57 (+3.84%), RSI14 43.97, ATR14 19.12, RVOL 1.25, SMA20 382.69, SMA50 381.87, SMA200 379.61 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 371.88 at 08:40 ET, IEX volume 80 (+2.57% vs close). Resistance 370.36 added (chart-derived, Dec 14 journal); swing CALL above 354.05 held Dec 14. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 366.18 (+1.00%), RSI14 45.36, ATR14 18.93, RVOL 0.88, SMA20 382.01, SMA50 381.62, SMA200 379.43 (300 completed SIP daily bars through 2026-12-15, split-adjusted). Premarket IEX thin: last 370.38 at 08:40 ET, IEX volume 570 (+1.15% vs close). Gap flags: above 370.36. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "UNH": {
+   "pivot": 347.1,
+   "pivot_label": "347.1 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    347.1,
+    339.89,
+    325.25,
+    319.13
+   ],
+   "resistance": [
+    349.33,
+    358.13,
+    359.23
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 349.16,
+   "day_change_pct": 3.03,
+   "prev_ohlc": {
+    "o": 338.08,
+    "h": 349.3299,
+    "l": 337.168,
+    "c": 349.16,
+    "v": 5762085
+   },
+   "sma20": 348.46,
+   "sma50": 379.71,
+   "sma200": 374.36,
+   "ema20": 354.79,
+   "rsi14": 43.18,
+   "atr14": 11.76,
+   "rvol": 0.69,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 341.69 (-1.25%). 20-session range 319.13-415.19. Support: 319.13 (swing low 2026-11-23). Resistance: 347.10 (swing low 2026-12-01), 358.13 (SMA20). SMA200 373.38 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -8.49% vs SMA200). Chart-derived levels until a completed-bar break confirms. Extra support 339.89 = prior daily low (thin swing map). Morning plan 2026-12-15 refresh: Dec 14 close 339.82 (-0.55%), RSI14 34.92, ATR14 11.56, RVOL 0.71, SMA20 354.75, SMA50 381.82, SMA200 373.61 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 337.76 (-0.61%), RSI14 34.04, ATR14 11.2, RVOL 0.6, SMA20 351.04, SMA50 381.0, SMA200 373.82 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "VZ": {
+   "pivot": 48.02,
+   "pivot_label": "swing high 2026-11-27 48.02 — close -0.19% vs it (chart-derived, Dec 14 refresh)",
+   "support": [
+    47.26,
+    46.98
+   ],
+   "resistance": [
+    48.02,
+    48.82
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 48.47,
+   "day_change_pct": 1.34,
+   "prev_ohlc": {
+    "o": 47.47,
+    "h": 48.48,
+    "l": 47.43,
+    "c": 48.47,
+    "v": 19993016
+   },
+   "sma20": 47.66,
+   "sma50": 46.01,
+   "sma200": 47.05,
+   "ema20": 47.65,
+   "rsi14": 59.01,
+   "atr14": 1.05,
+   "rvol": 0.97,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 47.93 (-0.17%). 20-session range 45.08-49.56. Support: 47.26 (SMA20), 46.98 (swing high 2026-11-05). Resistance: 48.02 (swing high 2026-11-27), 48.82 (swing low 2026-09-09). SMA200 47.09 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close +1.78% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 48.54 (+1.27%), RSI14 61.01, ATR14 1.07, RVOL 1.19, SMA20 47.37, SMA50 45.88, SMA200 47.09 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). Premarket IEX thin: last 48.03 at 08:15 ET, IEX volume 225 (-1.05% vs close).  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 47.8 (-1.52%), RSI14 54.27, ATR14 1.08, RVOL 1.21, SMA20 47.44, SMA50 45.92, SMA200 47.08 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "WDC": {
+   "pivot": 299.12,
+   "pivot_label": "SMA20 299.12 — close +1.59% vs it (chart-derived, Dec 14 refresh)",
+   "support": [
+    299.12,
+    290.11,
+    288.91
+   ],
+   "resistance": [
+    316.11,
+    319,
+    347.8,
+    348.88
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 380.03,
+   "day_change_pct": 9.27,
+   "prev_ohlc": {
+    "o": 366.49,
+    "h": 383.5499,
+    "l": 366.27,
+    "c": 380.03,
+    "v": 9824679
+   },
+   "sma20": 309.53,
+   "sma50": 327.64,
+   "sma200": 425.46,
+   "ema20": 319.26,
+   "rsi14": 63.9,
+   "atr14": 25.64,
+   "rvol": 1.47,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 303.89 (+2.41%). 20-session range 244.77-344.80. Support: 299.12 (SMA20), 288.91 (swing low 2026-12-08). Resistance: 316.11 (swing high 2026-11-19), 319.00 (swing high 2026-11-11). SMA200 423.99 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -28.33% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 315.35 (+3.77%), RSI14 50.5, ATR14 24.43, RVOL 1.08, SMA20 300.1, SMA50 331.98, SMA200 424.17 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 313.16 (-0.69%), RSI14 49.93, ATR14 24.02, RVOL 1.24, SMA20 301.71, SMA50 329.41, SMA200 424.38 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "XLK": {
+   "pivot": 162.1,
+   "pivot_label": "162.1 — Fri 2026-12-18 Fri 2026-12-18 plan gate (BOJ-reviewed 09:00 Cairo, plan-dec18.md)",
+   "support": [
+    162.1,
+    159.63,
+    157.41,
+    156.12,
+    154.9
+   ],
+   "resistance": [
+    165.54,
+    166.08,
+    167.75,
+    169.31
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 165.48,
+   "day_change_pct": 5.71,
+   "prev_ohlc": {
+    "o": 160.53,
+    "h": 165.54,
+    "l": 160.5,
+    "c": 165.48,
+    "v": 15274212
+   },
+   "sma20": 158.98,
+   "sma50": 171.94,
+   "sma200": 173.0,
+   "ema20": 160.69,
+   "rsi14": 52.61,
+   "atr14": 5.81,
+   "rvol": 0.99,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 156.07 (+1.21%). 20-session range 148.09-173.65. Support: 148.39 (swing low 2026-11-25). Resistance: 156.12 (swing low 2026-12-07), 159.63 (swing low 2026-11-17). SMA200 172.65 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -9.60% vs SMA200). Chart-derived levels until a completed-bar break confirms. Extra support 154.90 = prior daily low (thin swing map). Morning plan 2026-12-15 refresh: Dec 14 close 153.19 (-1.85%), RSI14 38.9, ATR14 5.75, RVOL 0.72, SMA20 159.87, SMA50 174.54, SMA200 172.72 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 152 (-0.78%), RSI14 37.97, ATR14 5.58, RVOL 0.77, SMA20 159.23, SMA50 173.56, SMA200 172.78 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  },
+  "ZM": {
+   "pivot": 87.33,
+   "pivot_label": "87.33 — Dec 14 close 86.84 (-0.56% vs pivot); book flat, own watch",
+   "support": [
+    85.73,
+    85.38,
+    80.62
+   ],
+   "resistance": [
+    87.33,
+    87.73,
+    91.41
+   ],
+   "close_date": "2026-12-17",
+   "last_close": 88.42,
+   "day_change_pct": -1.07,
+   "prev_ohlc": {
+    "o": 90.13,
+    "h": 90.6,
+    "l": 87.71,
+    "c": 88.42,
+    "v": 2689159
+   },
+   "sma20": 88.52,
+   "sma50": 92.69,
+   "sma200": 92.63,
+   "ema20": 89.66,
+   "rsi14": 46.74,
+   "atr14": 3.84,
+   "rvol": 0.65,
+   "note": "Dec 14 refresh from 80 completed SIP daily bars through 2026-12-11 close 87.23 (-1.22%). 20-session range 80.62-100.32. Support: 85.38 (swing low 2026-09-28), 80.62 (swing low 2026-11-20). Resistance: 87.33 (swing low 2026-12-01), 87.73 (swing low 2026-11-06). SMA200 92.36 (Dec 14 refresh: 260 completed SIP daily bars, last 200 closes through 2026-12-11; close -5.55% vs SMA200). Chart-derived levels until a completed-bar break confirms. Morning plan 2026-12-15 refresh: Dec 14 close 86.84 (-0.45%), RSI14 43.86, ATR14 4.15, RVOL 0.57, SMA20 89.21, SMA50 93.01, SMA200 92.42 (300 completed SIP daily bars through 2026-12-14, split-adjusted; ANT 17 bars, SMA20/50/200 null). No IEX premarket bars printed by ~09:07 ET pull.  Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-16 refresh: Dec 15 close 88.72 (+2.16%), RSI14 47.19, ATR14 4.07, RVOL 0.61, SMA20 88.84, SMA50 92.91, SMA200 92.5 (300 completed SIP daily bars through 2026-12-15, split-adjusted). No IEX premarket bars printed by ~09:06 ET pull. Desk levels/stations carried, not dropped; chart-derived until a completed-bar break confirms (rule #36)."
+  }
+ },
+ "updated": "2026-12-20: Monday 2026-12-21 levels (SPY QQQ ANT MU NVDA AMD MSFT) match 04-plans-levels/dg9-plan-2026-12-21.txt, from Fri 2026-12-18 closes; other 23 symbols unchanged since 2026-12-18 pre-open",
+ "macro_tags": [
+  "Fri Dec 18: BOJ hiked 1.25%->1.50% 7-2 as priced, Ueda measured/no preset pace; USD/JPY 161.63 08:40 ET (FXStreet) - yen weaker than Thu close ~161.50, between plan branches (no widen, no extra tighten)",
+  "Fri Dec 18: Quadruple Witching + Nasdaq-100/S&P 500 rebalance at close (~$7.6T expiry Citi via Bloomberg); ANT Nasdaq-100 entry Mon Dec 21 pre-open, index buying est >$12B JPMorgan (estimate)",
+  "Fri Dec 18 08:30 ET US current account Q3 deficit $361.4B (BEA) vs ~$300-325B expected; Michigan final sentiment 10:00 ET exp 55.7, 1y inflation exp watched (prelim 3.5%)",
+  "MU Thu after close: rev $63.61B/EPS 39.93 beats, guide ~$68.0B below whisper; PM Fri ~796.83 09:02 ET -7.32% (Finnhub); MS target 1080->1000 OW, JPM 1540->1075 OW (Reuters)",
+  "Approved plan governs (plan-dec18.md, Bob requested 02:33 Cairo, BOJ-reviewed 09:00 Cairo): protect Thu gain, half size max, SPY gate 711.43, QQQ 657.43, ANT 140.00/134.57, MU no-trade 774.80-806.34, SOXX/chips deferred, scenarios 45/30/25; Bob flat/cash, no open positions",
+  "Next week: Wed Dec 23 08:30 ET GDP final Q3 + Core PCE Nov (BEA); Thu Dec 24 early close 13:00 ET; Fri Dec 25 Christmas holiday; no desk-universe earnings Dec 21-24 found",
+  "Thu Dec 17: BoE held Bank Rate 4.0% 5-4 (surprise vs hike priced; Reuters/Barron's), ECB raised deposit rate 25bp to 2.75% as expected (Barron's/WSJ)",
+  "Thu Dec 17 08:30 ET US data: initial jobless claims 181K vs ~194-195K exp (DOL via investinglive/FXStreet); Philly Fed Dec 2.3 vs 12.0 exp, prior 6.3 (Philadelphia Fed via TradingView/trendandticker); building permits fell to 1.191M (globaleye24)",
+  "Thu Dec 17: Lutnick Senate Banking testimony on NVDA chip exports to China (~09:00 ET, ET/alertsify); Bloomberg report Anthropic talks to raise $17B to buy NVDA chips (TipRanks via metatradingclub) - unconfirmed",
+  "MRNA +~23% premarket: Merck/Moderna Phase 2 INTerpath-005 bladder-cancer interim met expansion criteria, no efficacy numbers released (joint release via Investopedia/optionspilot)"
+ ],
+ "premarket_notes": "Dec 18 ~09:07 ET IEX 5m pull full universe (single venue thin; no IEX PM bars for COIN/CRM/GLD/IBM/MRNA/NOW/PLTR/SLV/SMH/SPCX/SPY/STX/TSLA/UNH/VZ/WDC/XLK/ZM - thin venue, not absence). Gap flags (PM beyond a desk level Thu close had not crossed; watch only, never rule-#14 breaks): MU IEX 802.64 09:05 ET (-6.65%) below 811.11/806.34, inside 774.80-806.34 no-trade zone; MSTR IEX 55.05 08:55 ET (-6.38%) below pivot/support 56.59. Other PM (IEX thin): QQQ 662.80 08:50 ET (-0.69%, above 657.43 gate); ANT 138.09 08:50 ET (+0.43%, below 140.00); NVDA 135.48 09:00 ET (-1.66%, above 134.39 support); SOXX 145.17 09:05 ET (-2.43%, above 144.80 retest, deferred); AMD 499.27 (-1.56%); GOOGL 277.45 (-0.88%); MSFT 441.45 (+0.51%); AAPL 329.70 (+0.30%); META 704.82 (+0.14%); AMZN 259.20 (-0.09%). SPY no IEX PM bar; ES futures -0.28% 08:31 ET (wiseview).",
+ "note": "Pivots/levels computed 2026-12-14 from 80 completed SIP daily bars through the 2026-12-11 close (29 symbols). SMA200 added same day from a 260-bar completed SIP daily pull through 2026-12-11 (last 200 closes; 28/29 filled, SPCX null — 127 bars since 2026-06-12). Cross-check: recomputed last_close/SMA20/SMA50 matched this file for all 29 symbols. Support/resistance = nearest swing highs/lows (2-bar fractal) plus 20-session extremes and SMA20/SMA50 candidates, deduped within 0.3%. Indicators: SMA20/50/200, EMA20, Wilder RSI14/ATR14, RVOL vs prior-20d SIP volume — computed locally. macro_tags/regime refreshed Dec 14 from Scout's report (scout-news-dec14.md). Levels are chart-derived until a completed-bar break confirms (rule #36). Morning plan 2026-12-15: closes/indicators from 300 completed SIP daily bars through 2026-12-14 (split-adjusted, end 2026-12-14T17:20:00-04:00); raw pulls morning_2026-12-15_bars.json + morning_2026-12-15_premarket_iex.json; computed morning_2026-12-15_indicators.json. Levels carried from Dec 14 refresh + Dec 15 night stations (AAPL/MSFT/NVDA/SPY/ANT), additions CRM 161.47, MSTR 59.00, SPCX 148.81, TSLA 370.36 chart-derived. Morning plan 2026-12-16: raw pulls morning_2026-12-16_sip_daily.json + morning_2026-12-16_iex_premarket.json; computed morning_2026-12-16_analysis.json. Morning plan 2026-12-18: indicators recomputed locally from 300 completed SIP daily bars through 2026-12-17 close (split-adjusted, end 2026-12-17T17:20:00-05:00; ANT 20 bars, SPCX 131); raw pulls morning_2026-12-18_sip_daily.json + morning_2026-12-18_iex_premarket.json; computed morning_2026-12-18_analysis.json. Pivots/supports/resistance unchanged from BOJ-reviewed plan-dec18.md gates.",
+ "watch_mode": false,
+ "regime": {
+  "vix_close": 20.38,
+  "vix_prior_close": 23.77,
+  "vix_change_pct": -14.26,
+  "vix_latest": 20.67,
+  "vix_latest_change_pct_vs_close": 1.42,
+  "vix_latest_note": "VIX Thu close 20.38 -14.26% (Saxo/CBOE); Fri ~20.67 at 07:33 ET (options-recap), no verified 09:00 ET print. VIX1D closed 23.12 - Friday move priced rich. Still above 20.",
+  "vix_note": "Above 20 = volatile regime, options premiums expensive. Context only, never a signal.",
+  "wti_settle": 81.51,
+  "wti_prior_settle": 78.34,
+  "wti_change_pct_vs_settle": -1.41,
+  "wti_latest": 80.36,
+  "wti_latest_change_pct_vs_settle": -1.41,
+  "wti": 80.36,
+  "wti_change_pct": -1.41,
+  "wti_note": "WTI Jan settle Thu 81.51 +4.05%; Fri 80.36 at 04:29 ET -1.4% (Reuters), profit-taking after tanker-attack spike. Feb contract slipped under 80 per FXStreet - mind contract roll. Context only.",
+  "as_of": "2026-12-18 ~09:10 ET (morning plan; VIX 07:33 ET, WTI 04:29 ET prints)",
+  "sources": "BOJ/Ueda/USD-JPY: Reuters via CNA + FXStreet Dec 18. Witching: Citi via Bloomberg/apexwire. Current account: BEA. Michigan: UMich/Morningstar-DJ. MU: Reuters via CNA + Finnhub PM. VIX: Saxo/CBOE + options-recap. WTI: Reuters via Euronext. Premarket: Alpaca IEX 5m 09:07 ET; SIP daily 300 bars thru Dec 17 close.",
+  "alert_rules": "Sentinel speaks on gauges only if VIX crosses above 20, or VIX +/-15% vs prior close, or WTI +/-3% on day. Dec 18: VIX ~20.67 above 20, inside +/-15% band vs 20.38 (17.32-23.44); WTI 80.36 -1.41% vs settle 81.51, inside 3% line. Context only.",
+  "added": "2026-10-16 at Bob's request (VIX + crude added to the desk)",
+  "stale": false
+ }
+}

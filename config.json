@@ -1,0 +1,85 @@
+{
+  "version": "1.0.0",
+  "_notes": [
+    "Desk rules as numbers. Changing any value = a rule change: Bob approves it at the weekly review and it is logged in PLAYBOOK.md.",
+    "Times are New York (ET). The engine converts to Cairo time for Bob.",
+    "calendar: verify against the official NYSE list once a year; early_close_13 = 1:00 pm ET close."
+  ],
+  "session": {
+    "open": "09:30",
+    "close": "16:00",
+    "early_close": "13:00",
+    "scalp_window_end": "12:00",
+    "opening_drive_end": "10:00",
+    "four_hour_split": "13:30"
+  },
+  "schedule_et": ["10:05", "11:05", "12:05", "13:05", "14:05", "15:05"],
+  "prebell_et": "15:50",
+  "eod_et": "16:20",
+  "calendar": {
+    "holidays": [
+      "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19",
+      "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
+      "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18",
+      "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"
+    ],
+    "early_close_13": ["2026-11-27", "2026-12-24", "2027-11-26"]
+  },
+  "rules": {
+    "_rule_refs": "volume #24, touch Tier-B, quarantine #30, grade #27, movers #33, merge = same level within 0.02%",
+    "volume_lookback_bars": 20,
+    "atr_len": 14,
+    "touch_band_pct": 0.15,
+    "opening_drive_quarantine": true,
+    "swing_vol_lookback_buckets": 20,
+    "merge_tol_pct": 0.02,
+    "events_on_em": false,
+    "grade": {
+      "_note": "Rule #27 thresholds. The weak_* values are my reading of 'any single weak factor' — Bob confirms or changes them.",
+      "a_dist_atr": 0.5,
+      "a_range_atr": 0.7,
+      "a_vol": 1.5,
+      "weak_dist_atr": 0.15,
+      "weak_range_atr": 0.4,
+      "weak_vol": 1.1
+    },
+    "movers_pct": 2.0,
+    "movers_morning_et": "11:30",
+    "movers_midday_et": "13:30",
+    "cluster_min": 5,
+    "cluster_share": 0.7,
+    "max_items": 5
+  },
+  "regime": {
+    "vix_level": 20,
+    "vix_change_pct": 15,
+    "wti_change_pct": 3
+  },
+  "w1": {
+    "sma": 200,
+    "rsi_len": 2,
+    "rsi_below": 10
+  },
+  "rs_benchmark": {
+    "default": "QQQ",
+    "QQQ": "SPY"
+  },
+  "symbols": {
+    "US_ETF": ["GLD", "QQQ", "SLV", "SMH", "SOXX", "SPY", "XLK"],
+    "US_STOCK": ["AAPL", "AMD", "ANT", "AMZN", "COIN", "CRM", "GOOGL", "IBM", "META", "MRNA",
+                 "MSFT", "MSTR", "MU", "NOW", "NVDA", "PLTR", "SPCX", "STX", "TSLA", "UNH",
+                 "VZ", "WDC", "ZM"]
+  },
+  "plan_overrides": [
+    {
+      "from": "2026-12-21",
+      "to": "2026-12-25",
+      "source": "plan-week-dec21.md, approved by Bob 2026-12-19",
+      "symbols": {
+        "MU": "سكالب MU ممنوع لحد كسر سوينج مؤكد، نص حجم",
+        "MRNA": "سكالب MRNA ممنوع لحد كسر سوينج مؤكد، نص حجم",
+        "ANT": "ممنوع مطاردة عند القمة"
+      }
+    }
+  ]
+}
